@@ -512,3 +512,28 @@ footer p {
         font-size: 45px;
     }
 }
+/* FIX WARNA YULITA HOSTING */
+
+body,
+.hero {
+    background-color: #fff8fc !important;
+    color: #35243f;
+}
+
+header {
+    background: rgba(255, 248, 252, 0.95) !important;
+}
+
+.hero h1,
+.section-title h2 {
+    color: #35243f;
+}
+
+.hero-description {
+    color: #806b87;
+}
+
+.hero h1 span,
+.section-title span {
+    color: #e65b9b;
+}
