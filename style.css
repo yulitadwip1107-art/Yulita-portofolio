@@ -537,3 +537,55 @@ header {
 .section-title span {
     color: #e65b9b;
 }
+
+/* ===== NAVBAR BEAUTY ===== */
+
+header {
+    background: rgba(255, 248, 252, 0.96) !important;
+    box-shadow: 0 4px 20px rgba(210, 120, 170, 0.10);
+    border-bottom: 1px solid #f8dce9;
+}
+
+.brand {
+    color: #392743;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.brand span {
+    color: #e65b9b;
+}
+
+.nav-menu {
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-menu a {
+    color: #755e7c;
+    font-weight: 600;
+    transition: 0.3s;
+    position: relative;
+}
+
+.nav-menu a:hover {
+    color: #e65b9b;
+    transform: translateY(-2px);
+}
+
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #e65b9b;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
