@@ -289,3 +289,34 @@ footer {
     transform: translateY(-3px);
     box-shadow: 0 6px 15px rgba(38, 125, 224, 0.25);
 }
+/* KONTAK */
+.contact-container {
+    max-width: 850px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(30, 80, 140, 0.08);
+}
+
+.contact-card h3 {
+    color: #1761b5;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #65758b;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
