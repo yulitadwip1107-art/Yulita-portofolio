@@ -320,3 +320,27 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+/* INFORMASI BERANDA */
+.hero-info {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    margin-top: 55px;
+    flex-wrap: wrap;
+}
+
+.hero-info h3 {
+    color: #1761b5;
+    font-size: 21px;
+}
+
+.hero-info p {
+    color: #65758b;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .hero-info {
+        gap: 25px;
+    }
+}
