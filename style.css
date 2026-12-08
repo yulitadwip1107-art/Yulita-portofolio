@@ -385,3 +385,28 @@ footer {
 .testimonial-card p {
     color: #65758b;
 }
+.project-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.project-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 22px;
+    background: #E88EAE;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.project-btn:hover {
+    background: #D96C93;
+}
